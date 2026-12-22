@@ -1,2 +1,2 @@
-esto es un documento de texto
-segunda línea
+esto es un documento
+segunda fila
